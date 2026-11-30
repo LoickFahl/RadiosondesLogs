@@ -1,0 +1,2 @@
+timestamp,serial,frame,lat,lon,alt,vel_v,vel_h,heading,temp,humidity,pressure,type,freq_mhz,snr,f_error_hz,sats,batt_v,burst_timer,aux_data
+2026-11-30T00:36:10.004Z,X4533272,7304,46.75936,7.91283,30109.6,7.1,40.8,81.3,-273.0,-1.0,-1.0,RS41,403.500,6.4,625,12,2.5,,
