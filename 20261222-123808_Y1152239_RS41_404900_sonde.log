@@ -1,0 +1,3 @@
+timestamp,serial,frame,lat,lon,alt,vel_v,vel_h,heading,temp,humidity,pressure,type,freq_mhz,snr,f_error_hz,sats,batt_v,burst_timer,aux_data
+2026-12-22T12:38:23.998Z,Y1152239,7466,45.34221,8.98260,27109.0,7.0,28.3,104.8,-273.0,-1.0,-1.0,RS41,404.900,6.9,250,9,2.6,,
+2026-12-22T12:39:56.998Z,Y1152239,7559,45.33482,9.01542,27691.2,6.1,31.5,112.1,-273.0,-1.0,-1.0,RS41,404.900,7.0,250,9,2.5,,
